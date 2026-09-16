@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>September Notes</title>
+    <meta name="description" content="A personal birthday note.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts for modern Gen Z aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Grid Background & Grain -->
+    <div class="bg-grid"></div>
+    <div class="bg-grain"></div>
+    <div id="particles-bg" class="particles-bg"></div>
+
+    <!-- Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Universal Detail Modal -->
+    <div id="detail-modal" class="detail-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-box">
+            <button class="close-btn">&times;</button>
+            <div class="modal-inner-content">
+                <h3 id="modal-title" class="modal-title"></h3>
+                <p id="modal-body-text" class="modal-body-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Opening Section -->
+    <div id="intro" class="intro-screen">
+        <div class="intro-content">
+            <div class="intro-layer intro-layer-1"></div>
+            <div class="intro-layer intro-layer-2"></div>
+            <div class="intro-text">
+                <h1 class="fade-in-text text-delay-1">17 September</h1>
+                <p class="fade-in-text text-delay-2 small-text">hari spesial seseorang<br>yang pernah menjadi bagian dari cerita</p>
+                <h2 class="fade-in-text text-delay-3 happy-bday">happy birthday, nata</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Home Hero -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <!-- Decorative Elements -->
+                <div class="floating-element float-1">
+                    <div class="tape tape-1"></div>
+                    <span class="doodle-star">✨</span>
+                    <p class="handwriting">Sept 17</p>
+                </div>
+                <div class="floating-element float-2">
+                    <div class="paperclip"></div>
+                    <p class="handwriting">Memories</p>
+                </div>
+
+                <div class="hero-content">
+                    <h1 class="fade-up">happy birthday, nata <span class="sparkle">✨</span></h1>
+                    <p class="fade-up delay-1">aku membuat sesuatu kecil<br>untuk hari ini.</p>
+                    <button id="open-story-btn" class="glass-btn fade-up delay-2">lihat isinya</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Little Things Section (Bento Grid) -->
+        <section id="notes" class="notes-section">
+            <div class="bento-grid">
+                <!-- Card 01 -->
+                <div class="bento-card card-tall fade-up interactive-item" data-title="hal kecil yang kamu suka" data-content="beberapa hal sederhana yang pernah aku ingat.">
+                    <div class="tape tape-2"></div>
+                    <span class="card-number">01</span>
+                    <h3 class="card-title">hal kecil yang kamu suka</h3>
+                    <p class="card-subtitle handwriting">just small details</p>
+                    <div class="click-hint">tap to open</div>
+                </div>
+                
+                <!-- Card 02 -->
+                <div class="bento-card card-wide fade-up delay-1 interactive-item" data-title="cerita kecil" data-content="momen biasa yang ternyata punya arti tersendiri.">
+                    <span class="card-number">02</span>
+                    <h3 class="card-title">cerita kecil</h3>
+                    <p class="card-subtitle handwriting">good times</p>
+                    <div class="click-hint">tap to open</div>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="bento-card card-square fade-up delay-2 interactive-item" data-title="random memories" data-content="tidak untuk diulang,<br>hanya untuk dihargai.">
+                    <div class="paperclip"></div>
+                    <span class="card-number">03</span>
+                    <h3 class="card-title">random memories</h3>
+                    <p class="card-subtitle handwriting">thank you</p>
+                    <div class="click-hint">tap to open</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extra Personal Section -->
+        <section id="extra" class="extra-section">
+            <div class="extra-container fade-up">
+                <h3 class="section-subtitle">sedikit yang masih aku ingat</h3>
+                <p class="hint-text">tap each to remember</p>
+                <div class="chips-wrapper">
+                    <span class="chip fade-up delay-1 interactive-item" data-title="🍜 makanan favorit" data-content="martabak telur,<br>mie bakso,<br>dimsum mentai">makanan favorit 🍜</span>
+                    <span class="chip fade-up delay-2 interactive-item" data-title="🧋 minuman favorit" data-content="es boba silverqueen,<br>Milku biskuit,<br>Taro">minuman favorit 🧋</span>
+                    <span class="chip fade-up delay-3 interactive-item" data-title="🎧 hal random" data-content="playlist spotify yang sering diulang,<br>nyanyi random di jalan">hal random 🎧</span>
+                    <span class="chip fade-up delay-4 interactive-item" data-title="🪴 kebiasaan kecil" data-content="suka mainin ujung rambut,<br>ngeliatin langit kalau lagi pusing">kebiasaan kecil 🪴</span>
+                    <span class="chip fade-up delay-5 interactive-item" data-title="🎨 warna favorit" data-content="warna pastel,<br>biru muda,<br>sage green">warna favorit 🎨</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Birthday Message Section -->
+        <section id="wish" class="message-section">
+            <div class="quote-container fade-up">
+                <div class="quote-mark">"</div>
+                <div class="typewriter-container">
+                    <p class="typewriter-text" data-text="semoga di umur yang baru ini,|kamu selalu menemukan hal-hal baik."></p>
+                    <p class="typewriter-text" data-text="semoga apa yang kamu perjuangkan|berjalan sesuai harapan."></p>
+                    <p class="typewriter-text" data-text="tetap jadi versi terbaik dari dirimu."></p>
+                </div>
+                <div class="highlight-blob"></div>
+            </div>
+        </section>
+
+        <!-- Ending Section -->
+        <section id="farewell" class="ending-section">
+            <div class="ending-glow"></div>
+            <div class="ending-content">
+                <p class="fade-up">makasih ya,<br>untuk cerita yang pernah ada.</p>
+                <p class="fade-up delay-1">semoga kedepannya<br>kamu selalu bahagia.</p>
+                <h3 class="final-text fade-up delay-2">happy birthday, nata.</h3>
+            </div>
+        </section>
+        
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
